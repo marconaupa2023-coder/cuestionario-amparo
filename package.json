@@ -1,0 +1,13 @@
+{
+  "name": "cuestionario-amparo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cuestionario de Amparo y Hábeas Corpus (Landa y STC 04037-2022-PHC/TC)",
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
